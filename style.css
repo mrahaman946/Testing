@@ -1,0 +1,148 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+@font-face {
+  font-family: "SangBlue", sans-serif;
+  src: url(fonts/SangBlue/SangBleu\ Sunrise.ttf) format("truetype");
+  /* font-weight: 400;
+  font-style: normal; */
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1530px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+  padding: 0 50px;
+}
+.col25 {
+  max-width: 25%;
+  flex: 0 0 25%;
+  padding: 10px;
+  /* background-color: green; */
+}
+.content {
+  background-color: #aa6aaa;
+  border-radius: 10px;
+}
+.content h1 {
+  padding: 56px 0 0 30px;
+  font-family: "SangBlue";
+  font-size: 28px;
+  text-transform: capitalize;
+}
+.content p {
+  padding: 25px 48px 0 28px;
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.5;
+  text-transform: capitalize;
+}
+.content a {
+  display: block;
+  text-decoration: none;
+  color: black;
+  font-size: 19px;
+  padding: 112px 0 28px 28px;
+  font-family: "DM Sans", sans-serif;
+}
+.one,
+.four {
+  background-color: #aa6aaa;
+  color: white;
+}
+.two,
+.three {
+  background-color: #eae4ea;
+}
+.one a,
+.four a {
+  color: white;
+}
+
+.figure {
+  display: block;
+}
+.col25 img {
+  max-width: 100%;
+  /* height: auto; */
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+@media (max-width: 900px) {
+  .col25 {
+    max-width: 25%;
+    flex: 0 0 25%;
+    padding: 4px;
+  }
+  .content h1 {
+    font-size: 18px;
+    padding: 15px 0 0 15px;
+  }
+  .row {
+    padding: 5px;
+  }
+  .content p {
+    padding: 15px 10px 0 18px;
+    line-height: 1.1;
+    font-size: 12px;
+  }
+  .content a {
+    font-size: 14px;
+    padding: 20px 0 8px 12px;
+  }
+}
+@media (max-width: 420px) {
+  .col25 {
+    max-width: 50%;
+    flex: 0 0 50%;
+    padding: 4px;
+  }
+  .content h1 {
+    font-size: 18px;
+    padding: 15px 0 0 15px;
+  }
+  .row {
+    padding: 5px;
+  }
+  .content p {
+    padding: 15px 10px 0 18px;
+    line-height: 1.1;
+    font-size: 12px;
+  }
+  .content a {
+    font-size: 14px;
+    padding: 20px 0 8px 12px;
+  }
+}
+
+@media (max-width: 320px) {
+  .col25 {
+    max-width: 50%;
+    flex: 0 0 50%;
+    padding: 4px;
+  }
+  .content h1 {
+    font-size: 16px;
+    padding: 10px 0 0 10px;
+  }
+  .row {
+    padding: 0;
+  }
+  .content p {
+    padding: 10px 10px 0 14px;
+    line-height: 1.1;
+    font-size: 12px;
+  }
+  .content a {
+    font-size: 13px;
+    padding: 18px 0 7px 10px;
+  }
+}
